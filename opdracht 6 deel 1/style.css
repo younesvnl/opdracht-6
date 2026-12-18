@@ -1,0 +1,183 @@
+/* Algemene instellingen */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+ 
+body {
+    min-height: 100vh;
+    display: grid;
+    grid-template-columns: 1fr;
+    grid-template-areas:
+        "header"
+        "nav"
+        "hero"
+        "main"
+        "footer";
+    gap: 15px;
+    font-family: Arial, sans-serif;
+    background-color: #f2f2f2;
+}
+ 
+/* Header */
+header {
+    grid-area: header;
+    background-color: #222;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+ 
+header span {
+    color: orange;
+}
+ 
+/* Navigatie */
+nav {
+    grid-area: nav;
+    background-color: #444;
+    padding: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+}
+ 
+nav a {
+    color: white;
+    text-decoration: none;
+}
+ 
+/* Hero */
+.hero {
+    grid-area: hero;
+    background-color: #ddd;
+    text-align: center;
+    padding: 50px 20px;
+}
+ 
+.hero h2 {
+    margin-bottom: 10px;
+}
+ 
+/* Main */
+main {
+    grid-area: main;
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+    padding: 20px;
+}
+ 
+/* Categorieën */
+.categorie {
+    background-color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+ 
+.categorie h2 {
+    margin-bottom: 15px;
+}
+ 
+.categorie ul {
+    list-style: none;
+}
+ 
+.categorie li {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+ 
+/* Producten */
+.producten {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 20px;
+}
+ 
+.product {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    text-align: center;
+}
+ 
+.product img {
+    width: 100%;
+    border-radius: 5px;
+}
+ 
+.product h3 {
+    margin: 12px 0;
+}
+ 
+.product p {
+    margin-bottom: 12px;
+}
+ 
+.product strong {
+    display: block;
+    margin-bottom: 12px;
+    color: #222;
+}
+ 
+button {
+    background-color: #222;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+}
+ 
+/* Footer */
+footer {
+    grid-area: footer;
+    background-color: #222;
+    color: white;
+    padding: 25px;
+    text-align: center;
+}
+ 
+/* TABLET */
+@media (min-width: 600px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "nav"
+            "hero"
+            "main"
+            "footer";
+    }
+ 
+    .producten {
+        grid-template-columns: repeat(2, 1fr);
+    }
+ 
+    nav {
+        justify-content: space-around;
+    }
+}
+ 
+/* DESKTOP */
+@media (min-width: 1000px) {
+    body {
+        grid-template-columns: 1fr;
+        grid-template-areas:
+            "header"
+            "nav"
+            "hero"
+            "main"
+            "footer";
+    }
+ 
+    main {
+        grid-template-columns: 220px 1fr;
+    }
+ 
+    .producten {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
